@@ -1,0 +1,72 @@
+# Firebase App Hosting configuration for RAMESH ELECTRONICS AND HOME APPLIANCES
+# Requires Firebase Blaze plan (includes generous Cloud Run / App Hosting monthly free quota).
+# Starts in SANDBOX mode until live Supabase, Razorpay, and OTP secrets are configured
+# via `firebase apphosting:secrets:set <SECRET_NAME> --project ramesh-electronics-and-homea`.
+
+runConfig:
+  minInstances: 0
+  maxInstances: 4
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 512
+
+env:
+  - variable: APP_MODE
+    value: sandbox
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_APP_MODE
+    value: sandbox
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: DATA_BACKEND
+    value: sandbox
+    availability:
+      - RUNTIME
+  - variable: AI_PROVIDER
+    value: disabled
+    availability:
+      - RUNTIME
+  - variable: VIDEO_PROVIDER
+    value: manual
+    availability:
+      - RUNTIME
+  - variable: NEXT_PUBLIC_STORE_PHONE
+    value: "+91 9901041816"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_STORE_WHATSAPP
+    value: "919901041816"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_STORE_ADDRESS
+    value: "Ramdurg, Karnataka 591123"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_STORE_GSTIN
+    value: "OWNER_VERIFICATION_PENDING"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_LEGAL_ENTITY_VERIFIED
+    value: "false"
+    availability:
+      - BUILD
+      - RUNTIME
+  # For Production Mode, set these secrets in Cloud Secret Manager via Firebase CLI
+  # and switch APP_MODE=production, NEXT_PUBLIC_APP_MODE=production, DATA_BACKEND=supabase:
+  # - variable: SESSION_SECRET
+  #   secret: SESSION_SECRET
+  # - variable: OTP_HMAC_SECRET
+  #   secret: OTP_HMAC_SECRET
+  # - variable: SUPABASE_SERVICE_ROLE_KEY
+  #   secret: SUPABASE_SERVICE_ROLE_KEY
+  # - variable: RAZORPAY_KEY_SECRET
+  #   secret: RAZORPAY_KEY_SECRET
+  # - variable: RAZORPAY_WEBHOOK_SECRET
+  #   secret: RAZORPAY_WEBHOOK_SECRET

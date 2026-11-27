@@ -1,0 +1,107 @@
+-- ============================================================================
+-- Migration 0004: OPTIONAL Sandbox Sample Catalogue Seed
+-- DO NOT run in production without replacing with owner-verified SKUs,
+-- real MRP/selling prices, HSN codes, stock quantities, and licensed imagery.
+-- ============================================================================
+
+INSERT INTO public.products (
+  sku, model_number, slug,
+  name_en, name_hi, name_kn,
+  description_en, description_hi, description_kn,
+  brand, category, hsn_code,
+  mrp_paise, price_paise, gst_rate_pct, stock_qty,
+  warranty_months, warranty_summary_en, warranty_summary_hi, warranty_summary_kn,
+  verified_specs, country_of_origin, net_quantity,
+  has_authorized_3d_or_imagery, owner_verified, is_published
+) VALUES
+(
+  'REHA-TV-LG43UQ75', '43UQ7500PSF', 'lg-43-4k-uhd-smart-led-tv-43uq7500psf',
+  'LG 108 cm (43 inch) 4K Ultra HD Smart LED TV (43UQ7500PSF)',
+  'एलजी 108 सेमी (43 इंच) 4K अल्ट्रा एचडी स्मार्ट एलईडी टीवी (43UQ7500PSF)',
+  'ಎಲ್‌ಜಿ 108 ಸೆಂ.ಮೀ (43 ಇಂಚು) 4K ಅಲ್ಟ್ರಾ ಎಚ್‌ಡಿ ಸ್ಮಾರ್ಟ್ ಎಲ್‌ಇಡಿ ಟಿವಿ (43UQ7500PSF)',
+  '4K Ultra HD LED display with webOS Smart TV platform, α5 Gen5 AI Processor 4K, HDR10 Pro, and 20W stereo sound.',
+  'वेबओएस स्मार्ट टीवी, α5 जेन5 प्रोसेसर, HDR10 प्रो और 20W स्टीरियो साउंड के साथ 4K अल्ट्रा एचडी एलईडी टीवी।',
+  'webOS ಸ್ಮಾರ್ಟ್ ಟಿವಿ, α5 Gen5 ಪ್ರೊಸೆಸರ್, HDR10 ಪ್ರೊ ಮತ್ತು 20W ಸ್ಟೀರಿಯೋ ಸೌಂಡ್ ಹೊಂದಿರುವ 4K ಅಲ್ಟ್ರಾ ಎಚ್‌ಡಿ ಎಲ್‌ಇಡಿ ಟಿವಿ.',
+  'LG', 'TV', '8528',
+  4999000, 3299000, 18.00, 6,
+  12,
+  '1 Year Standard Manufacturer Warranty (subject to brand terms & invoice).',
+  '1 वर्ष की मानक निर्माता वारंटी (ब्रांड शर्तों और बिल के अधीन)।',
+  '1 ವರ್ಷದ ಪ್ರಮಾಣಿತ ತಯಾರಕರ ವಾರಂಟಿ (ಬ್ರಾಂಡ್ ನಿಯಮಗಳು ಮತ್ತು ಬಿಲ್‌ಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ).',
+  '{"screen_size":"108 cm (43 inch)","resolution":"3840 x 2160 (4K UHD)","refresh_rate":"60 Hz","hdmi_ports":"3","usb_ports":"1","audio_output":"20 W (2.0 Ch)","os":"webOS Smart TV"}'::jsonb,
+  'India', '1 Unit (TV, Remote, Stand, Power Cord, Manual)',
+  FALSE, FALSE, TRUE
+),
+(
+  'REHA-WM-SAM70FL', 'WW70T4020EE/TL', 'samsung-7kg-inverter-front-load-ww70t4020ee',
+  'Samsung 7 kg 5-Star Inverter Fully-Automatic Front Load Washing Machine (WW70T4020EE/TL)',
+  'सैमसंग 7 किग्रा 5-स्टार इन्वर्टर फ्रंट लोड वॉशिंग मशीन (WW70T4020EE/TL)',
+  'ಸ್ಯಾಮ್‌ಸಂಗ್ 7 ಕೆಜಿ 5-ಸ್ಟಾರ್ ಇನ್ವರ್ಟರ್ ಫ್ರಂಟ್ ಲೋಡ್ ವಾಷಿಂಗ್ ಮೆಷಿನ್ (WW70T4020EE/TL)',
+  '7 kg Front Load washing machine with Digital Inverter motor, Hygiene Steam cycle, and Diamond Drum design.',
+  'डिजिटल इन्वर्टर मोटर, हाइजीन स्टीम साइकिल और डायमंड ड्रम के साथ 7 किग्रा फ्रंट लोड वॉशिंग मशीन।',
+  'ಡಿಜಿಟಲ್ ಇನ್ವರ್ಟರ್ ಮೋಟಾರ್, ಹೈಜೀನ್ ಸ್ಟೀಮ್ ಮತ್ತು ಡೈಮಂಡ್ ಡ್ರಮ್ ಹೊಂದಿರುವ 7 ಕೆಜಿ ಫ್ರಂಟ್ ಲೋಡ್ ವಾಷಿಂಗ್ ಮೆಷಿನ್.',
+  'Samsung', 'Washing Machine', '8450',
+  3850000, 2949000, 18.00, 4,
+  24,
+  '2 Years Comprehensive Manufacturer Warranty (motor warranty per manufacturer card).',
+  '2 वर्ष की व्यापक निर्माता वारंटी (मोटर वारंटी निर्माता कार्ड के अनुसार)।',
+  '2 ವರ್ಷಗಳ ಸಮಗ್ರ ತಯಾರಕರ ವಾರಂಟಿ (ಮೋಟಾರ್ ವಾರಂಟಿ ತಯಾರಕರ ಕಾರ್ಡ್ ಪ್ರಕಾರ).',
+  '{"capacity":"7 kg","type":"Fully-Automatic Front Load","energy_rating":"5 Star BEE","max_spin_speed":"1000 RPM","motor":"Digital Inverter","programs":"Hygiene Steam, Quick 15 min, Drum Clean"}'::jsonb,
+  'India', '1 Unit (Machine, Inlet Hose, Drain Hose, Manual)',
+  FALSE, FALSE, TRUE
+),
+(
+  'REHA-REF-WHR265', 'IF INV CNV 278', 'whirlpool-265l-frost-free-convertible-if-inv-cnv-278',
+  'Whirlpool 265 L 3-Star Frost-Free Double Door Convertible Refrigerator (IF INV CNV 278)',
+  'व्हर्लपूल 265 लीटर 3-स्टार फ्रॉस्ट-फ्री डबल डोर कन्वर्टिबल रेफ्रिजरेटर (IF INV CNV 278)',
+  'ವರ್ಲ್‌ಪೂಲ್ 265 ಲೀಟರ್ 3-ಸ್ಟಾರ್ ಫ್ರಾಸ್ಟ್-ಫ್ರೀ ಡಬಲ್ ಡೋರ್ ಕನ್ವರ್ಟಿಬಲ್ ರೆಫ್ರಿಜರೇಟರ್ (IF INV CNV 278)',
+  '265 L frost-free double door refrigerator with IntelliSense Inverter technology and 5-in-1 convertible modes.',
+  'इंटेलीसेंस इन्वर्टर तकनीक और 5-इन-1 कन्वर्टिबल मोड के साथ 265 लीटर फ्रॉस्ट-फ्री डबल डोर रेफ्रिजरेटर।',
+  'ಇಂಟೆಲಿಸೆನ್ಸ್ ಇನ್ವರ್ಟರ್ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು 5-ಇನ್-1 ಕನ್ವರ್ಟಿಬಲ್ ಮೋಡ್‌ಗಳೊಂದಿಗೆ 265 ಲೀಟರ್ ಫ್ರಾಸ್ಟ್-ಫ್ರೀ ರೆಫ್ರಿಜರೇಟರ್.',
+  'Whirlpool', 'Refrigerator', '8418',
+  3545000, 2699000, 18.00, 5,
+  12,
+  '1 Year Product Warranty; compressor warranty per manufacturer terms.',
+  '1 वर्ष की उत्पाद वारंटी; कंप्रेसर वारंटी निर्माता शर्तों के अनुसार।',
+  '1 ವರ್ಷದ ಉತ್ಪನ್ನ ವಾರಂಟಿ; ಕಂಪ್ರೆಸರ್ ವಾರಂಟಿ ತಯಾರಕರ ನಿಯಮಗಳ ಪ್ರಕಾರ.',
+  '{"capacity":"265 Litres","defrost_type":"Frost-Free","energy_rating":"3 Star BEE","stabilizer_free":"Yes (95V - 300V)","shelves":"Toughened Glass"}'::jsonb,
+  'India', '1 Unit (Refrigerator, Warranty Card, User Manual)',
+  FALSE, FALSE, TRUE
+),
+(
+  'REHA-AC-VOL15T', '183V Vectra Platina', 'voltas-1-5-ton-3-star-inverter-split-ac-183v',
+  'Voltas 1.5 Ton 3-Star Inverter Split AC with Copper Condenser (183V Vectra Platina)',
+  'वोल्टास 1.5 टन 3-स्टार इन्वर्टर स्प्लिट एसी कॉपर कंडेनसर के साथ (183V Vectra Platina)',
+  'ವೋಲ್ಟಾಸ್ 1.5 ಟನ್ 3-ಸ್ಟಾರ್ ಇನ್ವರ್ಟರ್ ಸ್ಪ್ಲಿಟ್ ಎಸಿ ಕಾಪರ್ ಕಂಡೆನ್ಸರ್‌ನೊಂದಿಗೆ (183V Vectra Platina)',
+  '1.5 Ton adjustable inverter split air conditioner with 100% copper condenser coil and anti-dust filter.',
+  '100% कॉपर कंडेनसर कॉइल और एंटी-डस्ट फिल्टर के साथ 1.5 टन एडजस्टेबल इन्वर्टर स्प्लिट एसी।',
+  '100% ಕಾಪರ್ ಕಂಡೆನ್ಸರ್ ಕಾಯಿಲ್ ಮತ್ತು ಆಂಟಿ-ಡಸ್ಟ್ ಫಿಲ್ಟರ್ ಹೊಂದಿರುವ 1.5 ಟನ್ ಇನ್ವರ್ಟರ್ ಸ್ಪ್ಲಿಟ್ ಎಸಿ.',
+  'Voltas', 'AC', '8415',
+  6499000, 3499000, 28.00, 3,
+  12,
+  '1 Year Product Warranty; compressor warranty per manufacturer invoice.',
+  '1 वर्ष की उत्पाद वारंटी; कंप्रेसर वारंटी निर्माता बिल के अनुसार।',
+  '1 ವರ್ಷದ ಉತ್ಪನ್ನ ವಾರಂಟಿ; ಕಂಪ್ರೆಸರ್ ವಾರಂಟಿ ತಯಾರಕರ ಬಿಲ್ ಪ್ರಕಾರ.',
+  '{"tonnage":"1.5 Ton","energy_rating":"3 Star BEE","condenser":"100% Copper","refrigerant":"R32","iseer":"3.81"}'::jsonb,
+  'India', '1 Indoor Unit, 1 Outdoor Unit, Remote, Connecting Copper Kit',
+  FALSE, FALSE, TRUE
+),
+(
+  'REHA-MW-IFB25SC', '25SC4', 'ifb-25l-convection-microwave-oven-25sc4',
+  'IFB 25 L Convection Microwave Oven with Stainless Steel Cavity (25SC4)',
+  'आईएफबी 25 लीटर कन्वेक्शन माइक्रोवेव ओवन स्टेनलेस स्टील कैविटी के साथ (25SC4)',
+  'ಐಎಫ್‌ಬಿ 25 ಲೀಟರ್ ಕನ್ವೆಕ್ಷನ್ ಮೈಕ್ರೋವೇವ್ ಓವನ್ ಸ್ಟೇನ್‌ಲೆಸ್ ಸ್ಟೀಲ್ ಕ್ಯಾವಿಟಿಯೊಂದಿಗೆ (25SC4)',
+  '25 Litre convection microwave suitable for baking, grilling, reheating, and defrosting with child safety lock.',
+  'बेकिंग, ग्रिलिंग, रीहीटिंग और चाइल्ड सेफ्टी लॉक के साथ 25 लीटर कन्वेक्शन माइक्रोवेव ओवन।',
+  'ಬೇಕಿಂಗ್, ಗ್ರಿಲ್ಲಿಂಗ್, ರೀಹೀಟಿಂಗ್ ಮತ್ತು ಚೈಲ್ಡ್ ಸೇಫ್ಟಿ ಲಾಕ್ ಹೊಂದಿರುವ 25 ಲೀಟರ್ ಕನ್ವೆಕ್ಷನ್ ಮೈಕ್ರೋವೇವ್ ಓವನ್.',
+  'IFB', 'Microwave', '8516',
+  1659000, 1299000, 18.00, 7,
+  12,
+  '1 Year Machine Warranty; magnetron & cavity warranty per manufacturer terms.',
+  '1 वर्ष की मशीन वारंटी; मैग्नेट्रॉन और कैविटी वारंटी निर्माता शर्तों के अनुसार।',
+  '1 ವರ್ಷದ ಯಂತ್ರ ವಾರಂಟಿ; ಮ್ಯಾಗ್ನೆಟ್ರಾನ್ ಮತ್ತು ಕ್ಯಾವಿಟಿ ವಾರಂಟಿ ತಯಾರಕರ ನಿಯಮಗಳ ಪ್ರಕಾರ.',
+  '{"capacity":"25 Litres","type":"Convection","cavity":"Stainless Steel","power_output":"900 W Microwave","safety":"Child Lock, Overheating Protection"}'::jsonb,
+  'India', '1 Unit (Microwave, Glass Turntable, Grill Rack, Manual)',
+  FALSE, FALSE, TRUE
+)
+ON CONFLICT (sku) DO NOTHING;

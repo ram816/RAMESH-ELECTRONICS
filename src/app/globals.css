@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --brand-header-bg: #E1F4FF;
+  --brand-royal-blue: #1256A4;
+  --brand-royal-blue-dark: #0B3D7A;
+  --brand-yellow: #FFDC43;
+  --brand-ink-on-yellow: #0B1F3A;
+  --surface-bg: #F8FBFF;
+  --surface-card: #FFFFFF;
+  --text-primary: #0F2238;
+  --text-muted: #425466;
+  --border-subtle: #C9DFEE;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif;
+  overflow-x: clip;
+}
+
+*:focus-visible {
+  outline: 3px solid #1256A4;
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background-color: #1256A4;
+  color: #FFFFFF;
+}
+.btn-primary:hover {
+  background-color: #0B3D7A;
+}
+
+.btn-accent {
+  background-color: #FFDC43;
+  color: #0B1F3A;
+  font-weight: 700;
+}
+.btn-accent:hover {
+  background-color: #F4CE25;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

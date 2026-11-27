@@ -1,0 +1,16 @@
+{
+  "apphosting": {
+    "backendId": "ramesh-electronics-web",
+    "rootDir": ".",
+    "ignore": [
+      "node_modules",
+      ".git",
+      ".next",
+      ".sandbox-data",
+      "playwright-report",
+      "test-results",
+      "firebase-debug.log",
+      "firebase-debug.*.log"
+    ]
+  }
+}
